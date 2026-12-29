@@ -1,3 +1,7 @@
+# restored
+.env
+.vscode
+
 __pycache__
 .claude
 .cursor
@@ -13,5 +17,4 @@ debug-*.log
 .coverage
 llama_cache
 .smoke-results
-config.bat
 node_modules

@@ -96,3 +96,5 @@ Example commit on `main` after a packaging fix: bump `1.2.38` → `1.2.39`, run 
 ## TOOLS
 
 - Prefer built-in tools (grep, read_file, etc.) over manual workflows. Check tool availability before use.
+
+@./AGENTS.md
